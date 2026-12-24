@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root { --bg: #f3f1fe; --fg: #211a4d; --card: #fff; --line: #e2defa; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #120f2b; --fg: #f1efff; --card: #1f1a43; --line: #352e66; }
+}
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-card: var(--card);
+  --color-line: var(--line);
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+  --animate-drain: drain linear forwards;
+  @keyframes drain { from { width: 100%; } to { width: 0; } }
+}
+body { @apply bg-bg text-fg font-sans; }
+#root { @apply mx-auto max-w-md px-4 pt-5 pb-8; }
